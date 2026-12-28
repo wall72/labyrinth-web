@@ -34,7 +34,7 @@ test('deals a ready maze: 3D canvas renders, stats shown, v1 shell cache', async
     const shot = await page.locator('#board').screenshot();
     expect(shot.length).toBeGreaterThan(8000);
     const sw = await page.evaluate(async () => (await fetch('sw.js')).text());
-    expect(sw).toContain("'labyrinth-v1'");
+    expect(sw).toContain("'labyrinth-v2'");
     expect(sw).toContain('three.min.js');
     expect(sw).toContain('apple-touch-icon.png');
 });
